@@ -12,4 +12,4 @@ Examples:
 `++kick @Ronish#3883 doxing
 ++mute @Ronish#3883 30min posting links
 ++softban 728183506953437185 
-`++ban 728183506953437185`
+++ban 728183506953437185`
