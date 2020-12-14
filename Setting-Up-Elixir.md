@@ -11,7 +11,7 @@ There are some light requirements to using Vortex. These requirements are in pla
     
    * **Follow Discord's Terms of Service** - While not automatically detected, if a server is reported for ToS violations, Elixir may be manually removed.
     
-  > ⚠ Please read these requirements; Vortex may automatically leave your server if it does not meet them!
+  > ⚠ Please read these requirements; Elixir may automatically leave your server if it does not meet them!
 
  ## **Adding Elixir to Your Server**
 The first step is to make sure that Elixir is actually on your server! To add a bot to your server, you must have the Manage Server permission on the server. If you do, you can click this link to add Vortex to your server:
