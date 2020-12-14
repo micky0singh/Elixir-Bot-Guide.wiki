@@ -21,3 +21,7 @@ Examples:
 ### **Cleaning Messages**
 
 Elixir's `++cleanup` command supports many options and filters.
+
+### **Managing Warns**
+
+Some servers may heavily utilize the warn system, and others may not. Check with an admin or the server owner on the preference for using or not using the warn system. 
