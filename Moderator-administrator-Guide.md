@@ -19,3 +19,5 @@ Examples:
 > ++ban 728183506953437185
 
 ### **Cleaning Messages**
+
+Elixir's ++cleanup command supports many options and filters.
