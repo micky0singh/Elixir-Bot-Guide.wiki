@@ -32,5 +32,5 @@ When banning or kicking someone with the Discord client, you're given a box in w
 Usage:
 
 ```
- >>reason [case number] <reason> 
+ ++reason [case] <reason> 
 ```
