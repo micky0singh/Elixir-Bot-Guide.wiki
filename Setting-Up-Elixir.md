@@ -36,3 +36,4 @@ The Moderator/Administrator Role is a role that allows a user with said role to 
 > ⚠ Only the server owner can set mod or admin role for any help regarding setting the mod role contact @Ronish#3883
 
 ### Defender/Antiraid
+Elixir features Denfender/Andtiraid and emergency mode for the protection of your server. You can set the default Defender settings using `++dset`
