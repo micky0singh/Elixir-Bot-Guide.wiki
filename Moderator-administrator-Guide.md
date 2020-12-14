@@ -5,3 +5,5 @@ Elixir has all the tools that you need to moderate effectively and efficiently. 
 
 ## **🔨 Moderation Commands**
 ### **Kicking, Banning, Softbanning, Muting**
+
+All of these commands are very straightforward. The syntax for each is `++command <@users> [time] [reason]`. All of these supports user IDs instead of mentions if you prefer. Banning and muting support time aspects, and users will automatically be unbanned or unmuted after the amount of time has passed (kicking and softbanning do not support times). The reason is optional but highly recommended as it will be used in both Discord's Audit Log as well as Elixir's Moderation Log.
