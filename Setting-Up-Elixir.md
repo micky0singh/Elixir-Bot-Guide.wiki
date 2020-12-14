@@ -3,7 +3,7 @@
 There are some light requirements to using Vortex. These requirements are in place to help save resources. Your server must meet all of the requirements below, or Elixir will automatically leave your server.
   
 
-   * **10 or more human members** - Elixir is a moderation bot, and if you have fewer than 10 people, why do you need a bot to moderate anything?
+   * **10 or more human members** - Elixir is a moderation bot and music, and if you have fewer than 10 people, you wont be able to add elixir
      
    * **Strong knowledge of Discord and Discord bots, and the ability to read documentation** - Elixir is easy-to-use for admins and moderators, but only if 
      they are willing to put in the time to read the documentation (this wiki). In general, asking for support for a question answered here will result in 
