@@ -36,3 +36,8 @@ Usage:
 ```
 You can find the case number using `++casefor <@user>`.
 
+Examples:
+
+```
+++reason 70 spammer
+```
