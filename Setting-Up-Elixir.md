@@ -32,3 +32,5 @@ Elixir has various logs to keep track of different kinds of server activity. if 
 ### Moderator/Administrator Role
 
 The Moderator/Administrator Role is a role that allows a user with said role to use all Moderation/Administration commands. The full list of Moderation commands via `++help mod` / `++help admin`. To set a role to be the Moderator/Administrator role, use `++set addmodrole <rolename or roleid>` / `++set addadminrole <rolename or roleid>` (for example, if your moderator role is called "Staff", you'd run `++set addmodrole Staff`). To disable the Moderator role, run `++set removemodrole <rolename or roleid>`.
+
+> ⚠ Only the server owner can set mod or admin role for any help regarding setting the mod role contact @Ronish#3883
