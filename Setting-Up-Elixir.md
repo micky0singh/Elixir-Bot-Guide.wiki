@@ -23,3 +23,4 @@ If your server isn't listed, make sure you are correctly logged in by visiting h
 
 ## **Settings**
 
+### Muted Role
