@@ -27,3 +27,4 @@ Elixir's `++cleanup` command supports many options and filters.
 Some servers may heavily utilize the warn system, and others may not. Check with an admin or the server owner on the preference for using or not using the warn system. 
 
 ## **🔨 Reasons**
+When banning or kicking someone with the Discord client, you're given a box in which to type a reason. Additionally, Elixir's commands support reasons for the actions that you may perform with them. However, sometimes you might not have time to write out a reason, and when the action gets put in the moderation log, it says [no reason specified]. Don't worry! You can update this reason retroactively with the +reason command!
