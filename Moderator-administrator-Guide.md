@@ -9,15 +9,15 @@ Elixir has all the tools that you need to moderate effectively and efficiently. 
 All of these commands are very straightforward. The syntax for each is `++command <@users> [time] [reason]`. All of these supports user IDs instead of mentions if you prefer. Banning and muting support time aspects, and users will automatically be unbanned or unmuted after the amount of time has passed (kicking and softbanning do not support times). The reason is optional but highly recommended as it will be used in both Discord's Audit Log as well as Elixir's Moderation Log.
 
 Examples:
+```
+ ++kick @Ronish#3883 doxing
 
-> ++kick @Ronish#3883 doxing
->
-> ++mute @Ronish#3883 30min posting links
->
-> ++softban 728183506953437185 
->
-> ++ban 728183506953437185
+ ++mute @Ronish#3883 30min posting links
 
+ ++softban 728183506953437185 
+
+ ++ban 728183506953437185
+```
 ### **Cleaning Messages**
 
 Elixir's `++cleanup` command supports many options and filters.
@@ -28,3 +28,9 @@ Some servers may heavily utilize the warn system, and others may not. Check with
 
 ## **🔨 Reasons**
 When banning or kicking someone with the Discord client, you're given a box in which to type a reason. Additionally, Elixir's commands support reasons for the actions that you may perform with them. However, sometimes you might not have time to write out a reason, and when the action gets put in the moderation log, it says [no reason specified]. Don't worry! You can update this reason retroactively with the +reason command!
+
+Usage:
+
+```
+ >>reason [case number] <reason> 
+```
