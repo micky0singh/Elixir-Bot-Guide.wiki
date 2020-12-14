@@ -17,3 +17,5 @@ Examples:
 > ++softban 728183506953437185 
 >
 > ++ban 728183506953437185
+
+## **Cleaning Messages**
