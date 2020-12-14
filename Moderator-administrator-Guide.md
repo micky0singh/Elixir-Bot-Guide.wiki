@@ -18,4 +18,4 @@ Examples:
 >
 > ++ban 728183506953437185
 
-## **Cleaning Messages**
+### **Cleaning Messages**
