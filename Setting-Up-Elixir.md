@@ -14,3 +14,5 @@ There are some light requirements to using Vortex. These requirements are in pla
   > ⚠ Please read these requirements; Vortex may automatically leave your server if it does not meet them!
 
  ## **Adding Elixir to Your Server**
+The first step is to make sure that Elixir is actually on your server! To add a bot to your server, you must have the Manage Server permission on the server. If you do, you can click this link to add Vortex to your server:
+> ⚠ Please read the requirements above this section; Elixir may automatically leave your server if it does not meet the requirements
