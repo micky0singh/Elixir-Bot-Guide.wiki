@@ -28,3 +28,5 @@ The Muted role is a role that (usually) can be applied to a user to prevent them
 
 ### Logs
 Elixir has various logs to keep track of different kinds of server activity. if you need message logs you can use `++help messagelogs `.If your server is utilizing the warn system, it is recommended to enable (at minimum) the ModLog by using `++warningset warnchannel<#channel>`.
+
+### Moderator/Administrator Role
