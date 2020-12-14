@@ -1,1 +1,1 @@
-[![Discord Bots](https://discordbots.org/api/widget/status/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077)
+[![Discord Bots](https://discordbots.org/api/widget/status/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077) [![Discord Bots](https://discordbots.org/api/widget/lib/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077)
