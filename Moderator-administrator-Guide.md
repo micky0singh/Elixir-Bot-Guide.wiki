@@ -10,10 +10,10 @@ All of these commands are very straightforward. The syntax for each is `++comman
 
 Examples:
 
-`++kick @Ronish#3883 doxing
+> ++kick @Ronish#3883 doxing
 
-++mute @Ronish#3883 30min posting links
+> ++mute @Ronish#3883 30min posting links
 
-++softban 728183506953437185 
+> ++softban 728183506953437185 
 
-++ban 728183506953437185`
+> ++ban 728183506953437185
