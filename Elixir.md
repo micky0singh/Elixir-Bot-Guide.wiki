@@ -1,4 +1,4 @@
-[![Support](https://discordapp.com/api/guilds/732941183478661151/widget.png?style=shield)](https://discord.gg/ZhHpvazfh3) [![Discord Bots](https://discordbots.org/api/widget/status/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077) [![Discord Bots](https://discordbots.org/api/widget/lib/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077) [![Discord Bots](https://discordbots.org/api/widget/upvotes/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077) [![Discord Bots](https://discordbots.org/api/widget/servers/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077)
+[![Support](https://discordapp.com/api/guilds/732941183478661151/widget.png?style=shield)](https://discord.gg/ZhHpvazfh3) [![Discord Bots](https://discordbots.org/api/widget/status/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077) [![Discord Bots](https://discordbots.org/api/widget/upvotes/732916004656513077.svg)](https://discordbots.org/bot/732916004656513077)
 
 A Multi-Purpose Bot including many features such as Selfroles, Leveling, Profile, Muisc etc.
 
