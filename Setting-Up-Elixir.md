@@ -20,3 +20,6 @@ The first step is to make sure that Elixir is actually on your server! To add a 
 **https://discord.com/oauth2/authorize?client_id=732916004656513077&scope=bot&permissions=506850430**
 
 If your server isn't listed, make sure you are correctly logged in by visiting https://discordapp.com/login
+
+## **Settings**
+
