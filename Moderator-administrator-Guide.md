@@ -20,4 +20,4 @@ Examples:
 
 ### **Cleaning Messages**
 
-Elixir's ++cleanup command supports many options and filters.
+Elixir's `++cleanup` command supports many options and filters.
