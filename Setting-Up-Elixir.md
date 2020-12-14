@@ -1,6 +1,6 @@
  ## **Requirements**
 
-There are some light requirements to using Vortex. These requirements are in place to help save resources. Your server must meet all of the requirements below, or Vortex will automatically leave your server.
+There are some light requirements to using Vortex. These requirements are in place to help save resources. Your server must meet all of the requirements below, or Elixir will automatically leave your server.
   
 
    * **10 or more human members** - Elixir is a moderation bot, and if you have fewer than 10 people, why do you need a bot to moderate anything?
