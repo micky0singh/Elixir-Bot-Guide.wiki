@@ -10,3 +10,5 @@ There are some light requirements to using Vortex. These requirements are in pla
      being redirected back to this wiki.
     
    * **Follow Discord's Terms of Service** - While not automatically detected, if a server is reported for ToS violations, Elixir may be manually removed.
+    
+  > ⚠ Please read these requirements; Vortex may automatically leave your server if it does not meet them!
