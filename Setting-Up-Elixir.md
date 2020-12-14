@@ -25,3 +25,5 @@ If your server isn't listed, make sure you are correctly logged in by visiting h
 
 ### Muted Role
 The Muted role is a role that (usually) can be applied to a user to prevent them from sending messages, adding reactions, speaking, and connecting to voice channels. To create a Muted role with this default functionality, run `++muteset makerole` or settings a muted role by `++muteset role <@role>`. You can also customize the permissions after creation to your liking (such as also causing it to remove Read Messages perms in some channels, or allowing sending messages in a "time-out" channel).
+
+### Logs
