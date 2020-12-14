@@ -34,3 +34,5 @@ Usage:
 ```
  ++reason [case] <reason> 
 ```
+You can find the case number using `++casefor <@user>`.
+
