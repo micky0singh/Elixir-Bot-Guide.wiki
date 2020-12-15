@@ -16,7 +16,7 @@ Choose between two options.
 ```
 Flip a coin... or a user.
 
-```
+```css
 ++roll 
 ```
 Roll a random number.
