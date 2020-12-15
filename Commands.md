@@ -141,3 +141,16 @@ Searches for manga using Anilist
 
 ### ``++user <entered_title>``
 Searches users using Anilist
+
+## **📜Application**
+### ``++accept <target>``
+Accept a staff applicant.`<target>` can be a mention or an ID.
+
+### ``++apply``
+Apply to be a staff member.
+
+### ``++applysetup``
+Go through the initial setup process.
+
+### ``++deny``
+Deny a staff applicant.
