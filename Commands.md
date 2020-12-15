@@ -111,3 +111,20 @@ Unlock the channel for `@​everyone`.
 Unlock the entire server for `@​everyone`
 
 ## **📜 Admin**
+### ``++addrole <rolename> [user]``
+Add a role to a user.
+
+### ``++announceset <subcommand>``
+Change how announcements are sent in this guild. use `++help announceset` to get subcommands.
+
+### ``++editrole <subcommand>``
+Edit role settings. use `++help editrole` to get subcommands.
+
+### ``++removerole <rolename> [user]``
+Remove a role from a user.
+
+### ``++selfrole <subcommand>``
+Apply selfroles. use `++help selfrole` to get subcommands.
+
+### ``++selfroleset <subcommand>``
+Manage selfroles.use `++help selfroleset` to get subcommands.
