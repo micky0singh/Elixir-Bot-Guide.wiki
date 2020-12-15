@@ -93,3 +93,21 @@ Summon the bot to a voice channel.
 
 ### ``++volume [vol]``
 Set the volume, 1% - 150%.
+
+## **📜AdvancedLock**
+### ``++lock [seconds=0]``
+Lock `@​everyone` from sending messages.
+
+### ``++lockserver [confirmation=False]``
+Lock `@everyone` from sending messages in the entire server.
+
+### ``++setlock <subcommand>``
+Various Lock settings. use `++help setlock` for subcommand
+
+### ``++unlock``
+Unlock the channel for `@​everyone`.
+
+### ``++unlockserver``
+Unlock the entire server for `@​everyone`
+
+## **📜 Admin**
