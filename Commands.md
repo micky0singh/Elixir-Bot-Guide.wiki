@@ -171,7 +171,7 @@ Manage command aliases. use `++help alias` to get subcommands.
 Base command for deleting messages. use `++help cleanup` to get subcommands.
 
 # **📜Core**
-### ``++autoimmune <subcommand>
+### ``++autoimmune <subcommand>``
 Server settings for immunity from automated actions. use `++help autoimmune` to get subcommands.
 
 ### ``++contact``
@@ -186,7 +186,7 @@ Add servers or channels to the ignore list. use `++help ignore` to get subcomman
 ### ``++localallowlist <subcommand>``
 Server specific allowlist management commands. use `++help localallowlist` to get subcommands.
 
-### ``++localblocklist <subcommand>```
+### ``++localblocklist <subcommand>``
 Server specific blocklist management commands. use `++help localblocklist` to get subcommands.
 
 ### ``++set <subcommand>``
