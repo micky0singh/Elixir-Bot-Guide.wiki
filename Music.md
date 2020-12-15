@@ -20,3 +20,5 @@ Queue- Displays the queue.
 Now- Shows what song Elixir is currently playing.
 ```
 For more Music Commands check ###
+
+## **🎵 Equalizer**
