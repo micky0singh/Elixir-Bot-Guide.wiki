@@ -128,3 +128,16 @@ Apply selfroles. use `++help selfrole` to get subcommands.
 
 ### ``++selfroleset <subcommand>``
 Manage selfroles.use `++help selfroleset` to get subcommands.
+
+## **📜AniSearch**
+### ``++anime <entered_title>``
+Searches for anime using Anilist
+
+### ``++character <entered_title>``
+Searches for characters using Anilist
+
+### ``++manga <entered_title>``
+Searches for manga using Anilist
+
+### ``++user <entered_title>``
+Searches users using Anilist
