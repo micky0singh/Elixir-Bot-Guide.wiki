@@ -155,7 +155,7 @@ Go through the initial setup process.
 ### ``++deny``
 Deny a staff applicant.
 
-## ``📜AltDentifier``
+## **📜AltDentifier**
 ### ``++altcheck [member]``
 Check a user on AltDentifier.
 
