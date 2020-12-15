@@ -1,0 +1,2 @@
+## **🚩 What are Warns?**
+Warns are points that users accumulate for misbehaving. Warns are often represented by the triangular-flag emoji (🚩). Whenever a user receives Warns, they are sent a private message detailing the amount and reason for their Warns. When a user accumulates too many Warns, they are automatically punished according to the server's settings!
