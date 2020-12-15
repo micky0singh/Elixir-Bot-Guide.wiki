@@ -154,3 +154,11 @@ Go through the initial setup process.
 
 ### ``++deny``
 Deny a staff applicant.
+
+## ``📜AltDentifier``
+### ``++altcheck [member]``
+Check a user on AltDentifier.
+
+### ``++altset <subcommand>
+AltDentifier Settings. use `++help altcheck` to get subcommands.
+
