@@ -19,7 +19,7 @@ Queue- Displays the queue.
 
 Now- Shows what song Elixir is currently playing.
 ```
-For more Music Commands check ###
+For more Music Commands check [Music commands section in the Full Command Reference](https://github.com/micky0singh/Elixir-Bot-Guide/wiki/Commands#-audio)
 
 ## **🎵 Equalizer**
 ### **What is a equalizer?**
@@ -30,4 +30,4 @@ Usage:
 ```
 ++eq
 ```
-For more info on Elixir music commands check ###
+For more info on Elixir music commands check [Music commands section in the Full Command Reference](https://github.com/micky0singh/Elixir-Bot-Guide/wiki/Commands#-audio)
