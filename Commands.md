@@ -197,3 +197,8 @@ Remove servers or channels from the ignore list. use `++help unignore` to get su
 
 ### ``++uptime ``
 Shows Elixir's uptime.
+
+# **📜CustomCommands**
+
+### ``++customcom <subcommand>``
+Base command for Custom Commands management. use `++help customcom` for subcommands.
