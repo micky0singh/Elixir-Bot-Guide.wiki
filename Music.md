@@ -30,3 +30,4 @@ Usage:
 ```
 ++eq
 ```
+For more info on Elixir music commands check ###
