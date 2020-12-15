@@ -28,3 +28,68 @@ Start or stop the stopwatch.
 Search the Urban Dictionary.
 
 ## **📜 Audio**
+### ``++audioset <subcommand>``
+Music configuration options. just type `++help audioset` to get all the sub commands.
+
+### ``++autoplay``
+Starts auto play.
+
+### ``++bump <index>``
+Bump a track number to the top of the queue.
+
+### ``++bumpplay [play_now=False] <query>``
+Force play a URL or search for a track.
+
+### ``++disconnect``
+Disconnect from the voice channel.
+
+### ``++eq``
+Equalizer management.
+
+### ``++now``
+Now playing.
+
+### ``++pause`` 
+Pause or resume a playing track.
+
+### ``++percent``
+Queue percentage.
+
+### ``++play <song name or url>``
+Play a URL or search for a track.
+
+### ``++prev ``
+Skip to the start of the previously played track.
+
+### ``++queue`` 
+List the songs in the queue.
+
+### ``++remove <song name or url>``
+Remove a specific track number from the queue.
+
+### ``++repeat``
+Toggle repeat.
+
+### ``++search <song name>``
+Pick a track with a search.
+
+### ``++seek <seconds>``
+Seek ahead or behind on a track by seconds or a to a specific time.
+
+### ``++shuffle``
+Toggle shuffle.
+
+### ``++sing ``
+Make Elixir sing one of his songs.
+
+### ``++skip [skip_to_track]``
+Skip to the next track, or to a given track number.
+
+### ``++stop ``
+Stop playback and clear the queue.
+
+### ``++summon ``
+Summon the bot to a voice channel.
+
+### ``++volume [vol]``
+Set the volume, 1% - 150%.
