@@ -22,3 +22,6 @@ Now- Shows what song Elixir is currently playing.
 For more Music Commands check ###
 
 ## **🎵 Equalizer**
+### **What is a equalizer?**
+Well basically you can use an equalizer to change the audio settings like the bass or treble and it's highly customizable
+![eq](https://cdn.discordapp.com/attachments/787372466287935510/788379854961770536/unknown.png)
