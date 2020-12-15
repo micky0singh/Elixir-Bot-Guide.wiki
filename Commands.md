@@ -11,9 +11,9 @@ Ask 8 ball a question.
 ``` 
 Choose between two options.
 
-### ```
+```
 ### ++flip [@user]
-### ```
+```
 Flip a coin... or a user.
 
 ```
