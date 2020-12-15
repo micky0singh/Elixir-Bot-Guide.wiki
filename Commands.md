@@ -11,12 +11,12 @@ Ask 8 ball a question.
 ``` 
 Choose between two options.
 
-```
-++flip [@user]
-```
+### ```
+### ++flip [@user]
+### ```
 Flip a coin... or a user.
 
-```css
+```
 ++roll 
 ```
 Roll a random number.
