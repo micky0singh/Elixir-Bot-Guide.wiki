@@ -204,3 +204,13 @@ Shows Elixir's uptime.
 
 ### ``++customcom <subcommand>``
 Base command for Custom Commands management. use `++help customcom` for subcommands.
+
+# **📜Defender**
+### ``++alert``
+Alert the staff members
+
+### ``++defender <subcomamnd>``
+Defender commands reserved to staff. use `++help defender` for subcommands.
+
+### ``++dset <subcommand>``
+Defender system settings. use `++help dset` for subcommands.
