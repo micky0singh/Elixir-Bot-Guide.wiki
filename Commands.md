@@ -1,42 +1,28 @@
 This is a summary of all of Elixir's commands. Arguments surrounded by `<>` are required, and arguments surrounded by `[]` are optional. Do not include `<>` nor `[]` when running commands!
 
 ## **📜 General**
-```
-++8 
-```
+
+### ``++8`` 
 Ask 8 ball a question.
 
-```
-++choose <choice1> <choice2>
-``` 
+### ``++choose <choice1> <choice2>``
 Choose between two options.
 
-```
-### ++flip [@user]
-```
+
+###  `` ++flip [@user] ``
 Flip a coin... or a user.
 
-```
-++roll 
-```
+### ``++roll`` 
 Roll a random number.
 
-```
-++rps <your_choice>
-```
+### ``++rps <your_choice>``
 Play Rock Paper Scissors.
 
-```
-++serverinfo 
-```
+### ``++serverinfo``
 Show server information.
 
-```
-++stopwatch 
-```
+### ``++stopwatch`` 
 Start or stop the stopwatch.
 
-```
-++urban <word>
-```
+### ``++urban <word>``
 Search the Urban Dictionary.
