@@ -214,3 +214,12 @@ Defender commands reserved to staff. use `++help defender` for subcommands.
 
 ### ``++dset <subcommand>``
 Defender system settings. use `++help dset` for subcommands.
+
+### ``++silence <rank>``
+Enables server wide message autodeletion for the specified rank (and below)
+
+### ``++vaporize [members...]``
+Gets rid of bad actors in a quick and silent way
+
+### ``++voteout <user>``
+Initiates a vote to expel a user from the server
