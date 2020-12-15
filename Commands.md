@@ -159,6 +159,6 @@ Deny a staff applicant.
 ### ``++altcheck [member]``
 Check a user on AltDentifier.
 
-### ``++altset <subcommand>
+### ``++altset <subcommand>``
 AltDentifier Settings. use `++help altcheck` to get subcommands.
 
