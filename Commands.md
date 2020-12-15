@@ -27,7 +27,7 @@ Start or stop the stopwatch.
 ### ``++urban <word>``
 Search the Urban Dictionary.
 
-## **📜 Audio**
+# **📜 Audio**
 ### ``++audioset <subcommand>``
 Music configuration options. just type `++help audioset` to get all the sub commands.
 
@@ -94,7 +94,7 @@ Summon the bot to a voice channel.
 ### ``++volume [vol]``
 Set the volume, 1% - 150%.
 
-## **📜AdvancedLock**
+# **📜AdvancedLock**
 ### ``++lock [seconds=0]``
 Lock `@​everyone` from sending messages.
 
@@ -110,7 +110,7 @@ Unlock the channel for `@​everyone`.
 ### ``++unlockserver``
 Unlock the entire server for `@​everyone`
 
-## **📜 Admin**
+# **📜 Admin**
 ### ``++addrole <rolename> [user]``
 Add a role to a user.
 
@@ -129,7 +129,7 @@ Apply selfroles. use `++help selfrole` to get subcommands.
 ### ``++selfroleset <subcommand>``
 Manage selfroles.use `++help selfroleset` to get subcommands.
 
-## **📜AniSearch**
+# **📜AniSearch**
 ### ``++anime <entered_title>``
 Searches for anime using Anilist
 
@@ -142,7 +142,7 @@ Searches for manga using Anilist
 ### ``++user <entered_title>``
 Searches users using Anilist
 
-## **📜Application**
+# **📜Application**
 ### ``++accept <target>``
 Accept a staff applicant.`<target>` can be a mention or an ID.
 
@@ -155,7 +155,7 @@ Go through the initial setup process.
 ### ``++deny``
 Deny a staff applicant.
 
-## **📜AltDentifier**
+# **📜AltDentifier**
 ### ``++altcheck [member]``
 Check a user on AltDentifier.
 
