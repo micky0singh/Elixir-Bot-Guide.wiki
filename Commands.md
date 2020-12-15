@@ -163,9 +163,37 @@ Check a user on AltDentifier.
 AltDentifier Settings. use `++help altcheck` to get subcommands.
 
 # **📜Alias**
-### ``++alias <subcommand``
+### ``++alias <subcommand>``
 Manage command aliases. use `++help alias` to get subcommands.
 
 # **📜Cleanup**
 ### ``++cleanup <subcommand>``
 Base command for deleting messages. use `++help cleanup` to get subcommands.
+
+# **📜Core**
+### ``++autoimmune <subcommand>
+Server settings for immunity from automated actions. use `++help autoimmune` to get subcommands.
+
+### ``++contact``
+Sends a message to the owner.
+
+### ``++embedset <subcommand>``
+Commands for toggling embeds on or off. use `++help embedset`
+
+### ``++ignore <subcommand>``
+Add servers or channels to the ignore list. use `++help ignore` to get subcommands.
+
+### ``++localallowlist <subcommand>``
+Server specific allowlist management commands. use `++help localallowlist` to get subcommands.
+
+### ``++localblocklist <subcommand>```
+Server specific blocklist management commands. use `++help localblocklist` to get subcommands.
+
+### ``++set <subcommand>``
+Changes Elixir's settings. use `++help set` yo get subcommands.
+
+### ``++unignore <sucommand>``
+Remove servers or channels from the ignore list. use `++help unignore` to get subcommands.
+
+### ``++uptime ``
+Shows Elixir's uptime.
