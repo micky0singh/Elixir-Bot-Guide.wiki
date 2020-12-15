@@ -162,3 +162,10 @@ Check a user on AltDentifier.
 ### ``++altset <subcommand>``
 AltDentifier Settings. use `++help altcheck` to get subcommands.
 
+# **📜Alias**
+### ``++alias <subcommand``
+Manage command aliases. use `++help alias` to get subcommands.
+
+# **📜Cleanup**
+### ``++cleanup <subcommand>``
+Base command for deleting messages. use `++help cleanup` to get subcommands.
