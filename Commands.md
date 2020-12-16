@@ -271,3 +271,60 @@ Allow you to start earning experience !
 ### ``++toplevel``
 Show the server leaderboard !
 
+# **📜LoveCalculator**
+### ``++lovecalculator <lover> <loved>``
+Calculate the love percentage!
+
+### ``++messageslog <subcommand>``
+Manage message logging. use `++help messageslog` to get subcommand.
+
+# **📜LoveCalculator**
+### ``++ban <user> [days] [reason]``
+Ban a user from this server and optionally delete days of messages. A user ID should be provided if the user is not a member of this server.If days is not a number, it's treated as the first word of the reason.
+
+### ``++kick <user> [reason]``
+Kick a user.If a reason is specified, it will be the reason that shows up in the audit log.
+
+### ``++massban [user_ids]... [days] [reason]``
+Mass bans user(s) from the server. User IDs need to be provided in order to ban using this command.
+
+### ``++modset <subcommand>``
+Manage server administration settings. use `++help modset` to get subcommands.
+
+### ``++names <user>``
+Show previous names and nicknames of a user.
+
+### ``++rename <user> [nickname]``
+Change a user's nickname. Leaving the nickname empty will remove it.
+
+### ``++slowmode [interval=0:00:00]``
+Changes channel's slowmode setting. Interval can be anything from 0 seconds to 6 hours. Use without parameters to disable.
+
+### ``++softban <user> [reason]``
+Kick a user and delete 1 day's worth of their messages.
+
+### ``++tempban <user> [duration] [days] [reason]``
+Temporarily ban a user from this server.
+
+### ``++unban <user_id> [reason]``
+Unban a user from this server.
+```
+Requires specifying the target user's ID. To find this, you may either:
+1. Copy it from the mod log case (if one was created), or
+2. enable developer mode, go to Bans in this server's settings, right-
+click the user and select 'Copy ID'.
+```
+
+### ``++userinfo [user]``
+Show information about a user.
+This includes fields for status, discord join date, server, join date, voice state and previous names/nicknames.
+
+### ``++voiceban <user> [reason]``
+Ban a user from speaking and listening in the server's voice channels.
+
+### ``++voicekick <member> [reason]``
+Kick a member from a voice channel.
+
+### ``++voiceunban <user> [reason]``
+Unban a user from speaking and listening in the server's voice channels.
+
