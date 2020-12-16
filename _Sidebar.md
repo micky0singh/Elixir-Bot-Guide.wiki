@@ -6,3 +6,5 @@
 **[🔨 Moderator/ Administrator Guide](https://github.com/micky0singh/Elixir-Bot-Guide/wiki/Moderator-administrator-Guide)**
 
 **[🎵 Music Guide](https://github.com/micky0singh/Elixir-Bot-Guide/wiki/Music)**
+
+**[📜 Full Command Reference](https://github.com/micky0singh/Elixir-Bot-Guide/wiki/Commands)**
