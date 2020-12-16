@@ -497,7 +497,7 @@ Username, and Discriminator and the emoji name.
 ### ``++guildedit <subcommnd>``
 Edit various guild settings. use `++help guildedit` to get subcommands.
 
-### ``++pruneroles <subcommand>
+### ``++pruneroles <subcommand>``
 Perform various actions on users who haven't spoken in x days
 **Note: This will only check if a user has talked in the past x days whereas**
 **discords built in Prune checks online status**
