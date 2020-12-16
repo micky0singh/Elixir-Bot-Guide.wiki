@@ -256,7 +256,7 @@ Retrieve the first search result from Giphy.
 Retrieve a random GIF from a Giphy search.
 
 # **📜Leveler**
-### ``++levelerset <subcommand>
+### ``++levelerset <subcommand>``
 Configuration commands. use `++help levelerset` to get subcommands.
 
 ### ``++profile [user]``
