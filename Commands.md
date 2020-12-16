@@ -566,6 +566,16 @@ List the warnings for the specified user.
 ### ``++warningset <subcommand>``
 Manage settings for Warnings.use `++help warningset` for subcommands.
 
-### ``++warnreason <subcommand>
+### ``++warnreason <subcommand>``
 Manage warning reasons. use `++help warnreason` for subcommands.
 
+# **📜Werewolf**
+### ``++buildgame``
+Create game codes to run custom games.
+Pick the roles or randomized roles you want to include in a game
+
+### ``++ww <subcommand>``
+Base command for this cog. Check help for the commands list. use `++help ww` for subcommands.
+
+### ``++wwset <subcommand>``
+Base command to adjust settings. Check help for command list. use `++help wwswt` for subcommands.
