@@ -525,3 +525,47 @@ use `++help trivia` to get subcommands.
 
 ### ``++triviaset <subcommand>``
 Manage Trivia settings. use `++help triviaset` to get subcommands.
+
+# **📜Warnings**
+### ``++actionlist ``
+List all configured automated actions for Warnings.
+
+### ``++mywarnings ``
+List warnings for yourself.
+
+### ``++reasonlist``
+List all configured reasons for Warnings.
+
+### ``++unwarn <user> <warn_id> [reason]``
+Remove a warning from a user.
+
+### ``++warn <user> [points=1] <reason>``
+Warn the user for the specified reason.
+```
+<points> number of points the warning should be for. If no number is supplied
+1 point will be given. Pre-set warnings disregard this.
+<reason> can be a registered reason if it exists or a custom one
+is created by default.
+```
+
+### ``++warnaction <subcommand>``
+Manage automated actions for Warnings.
+Actions are essentially command macros. Any command can be run
+when the action is initially triggered, and/or when the action
+is lifted.
+
+Actions must be given a name and a points threshold. When a
+user is warned enough so that their points go over this
+threshold, the action will be executed.
+
+use `++help warnaction` for subcommands.
+
+### ``++warnings <user>``
+List the warnings for the specified user.
+
+### ``++warningset <subcommand>``
+Manage settings for Warnings.use `++help warningset` for subcommands.
+
+### ``++warnreason <subcommand>
+Manage warning reasons. use `++help warnreason` for subcommands.
+
