@@ -223,3 +223,8 @@ Gets rid of bad actors in a quick and silent way
 
 ### ``++voteout <user>``
 Initiates a vote to expel a user from the server
+
+# **📜ImgWelcome
+### ``++imgwelcome <subcommand>
+Configuration options for the welcome image.
+You must have server administrator perms or the bot's Admin or Mod role to use imgwelcome commands. use `++help imgwelcome` to get subcommands.
