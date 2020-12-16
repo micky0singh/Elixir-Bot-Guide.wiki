@@ -468,3 +468,44 @@ Use without arguments for interactive reporting, or do
 
 ### ``++reportset <subcommand>``
 Manage Reports. use `++help reportset` to get subcommands.
+
+# **📜Seen**
+### ``++seen <author>``
+Shows last time a user was seen in chat.
+
+# **📜ServerStats**
+### ``++avatar [members]``
+Display a users avatar in chat
+
+### ``++botstats``
+Display stats about the bot
+
+### ``++channeledit <subcommands>`` 
+Modify channel options. use `++help channeledit` to get subcommands.
+
+### ``++channelstats [channel]``
+Gets total messages in a specific channel as well as the user who
+has posted the most in that channel
+
+### ``++emoji <emoji>``
+Post a large size emojis in chat
+
+### ``++getreactions <message>``
+Gets a list of all reactions from specified message and displays the user ID,
+Username, and Discriminator and the emoji name.
+
+### ``++guildedit <subcommnd>``
+Edit various guild settings. use `++help guildedit` to get subcommands.
+
+### ``++pruneroles <subcommand>
+Perform various actions on users who haven't spoken in x days
+**Note: This will only check if a user has talked in the past x days whereas**
+**discords built in Prune checks online status**
+use `++help pruneroles` to get subcommands.
+
+### ``++topic [channel] [topic]``
+Sets a specified channels topic
+channel is optional and if not supplied will use the current channel
+**Note: The maximum number of characters is 1024**
+
+```
