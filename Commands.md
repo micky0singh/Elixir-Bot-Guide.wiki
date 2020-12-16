@@ -225,6 +225,32 @@ Gets rid of bad actors in a quick and silent way
 Initiates a vote to expel a user from the server
 
 # **📜ImgWelcome**
-### `++imgwelcome <subcommand>`
+### ``++imgwelcome <subcommand>``
 Configuration options for the welcome image.
 You must have server administrator perms or the bot's Admin or Mod role to use imgwelcome commands. use `++help imgwelcome` to get subcommands.
+
+# **📜Downloader**
+### ``++findcog <command name>``
+Find which cog a command comes from.
+
+# **📜Dungeon**
+### `` ++banish <user>``
+Strip a user of their roles, apply the dungeon role, and blacklist them.
+If the blacklist toggle is off, the user will not be blacklisted from the bot.
+
+### **++dungeon <subcommand>
+Main dungeon commands. use `++help dungeon` to get all subcommands.
+
+# **📜Filter**
+### ``++filter <subcommand>``
+Add or remove words from server filter. use `++help filter` to get all subcommands.
+
+### ``++filterset <subcommand>``
+Manage filter settings. use `++help filterset` to get all subcommands
+
+# **📜Image**
+### ``++gif [keywords...]``
+Retrieve the first search result from Giphy.
+
+### ``++gifr [keywords...]``
+Retrieve a random GIF from a Giphy search.
