@@ -377,3 +377,31 @@ Mute a user in their current voice channel.<users...> is a space separated list 
 
 ### ``++voiceunmute <users...> [reason]``
 Unmute a user in their current voice channel. <users...> is a space separated list of usernames, ID's, or mentions. [reason] is the reason for the unmute.
+
+# **📜NickNamer**
+### ``++cnick <user> <nickname> [reason]``
+Forcibly change a user's nickname.
+
+### ``++freezenick <user> <nickname> [reason=Nickname frozen.]``
+Freeze a users nickname.
+
+### ``++nick <user> [reason]``
+Forcibly change a user's nickname to a predefined string.
+
+### ``++nickpurge [are_you_sure]``
+Remove all nicknames in the server.
+
+### ``++nickset <subcommand>``
+Nicknamer settings. use `++help nickset` Nicknamer settings
+
+### ``++tempnick <user> <duration> <nickname> [reason=User has been temporarily renamed.]``
+Temporarily rename a user.
+**IMPORTANT: For better performance, temporary nicknames are checked in a 10 minute intervall.**
+
+### ``++unfreezenick <user>``
+Unfreeze a user's nickname.
+
+# **📜NitroRole**
+
+### ``++nitrorole <subcommand>``
+Settings for NitroRole cog. use `++help nitrorole` to get subcommands.
