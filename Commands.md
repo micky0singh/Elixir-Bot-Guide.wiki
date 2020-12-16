@@ -508,4 +508,20 @@ Sets a specified channels topic
 channel is optional and if not supplied will use the current channel
 **Note: The maximum number of characters is 1024**
 
-```
+# **📜Sticky**
+### ``++sticky <content>``
+Sticky a message to this channel. use `++help sticky` to get subcommands.
+
+### ``++unsticky [force=False]``
+Remove the sticky message from this channel.
+Deleting the sticky message will also unsticky it.
+
+# **📜Trivia**
+### ``++trivia [categories...]``
+Start trivia session on the specified category.
+You may list multiple categories, in which case the trivia will involve
+questions from all of them. 
+use `++help trivia` to get subcommands.
+
+### ``++triviaset <subcommand>``
+Manage Trivia settings. use `++help triviaset` to get subcommands.
