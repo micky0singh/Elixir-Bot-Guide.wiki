@@ -352,3 +352,28 @@ Settings for assignable roles. use `++help modroles` to get subcommands.
 ### ``++unassignrole <role> <member>``
 Unassign a role from a member.
 **NOTE: The role is case sensitive!**
+
+# **📜Mutes**
+### ``++activemutes``
+Displays active mutes on this server.
+
+### ``++mute <users...> [time_and_reason]``
+Mute users. <users...> is a space separated list of usernames, ID's, or mentions. ++[time_and_reason] is the time to mute for and reason. Time is any valid time length such as 30 minutes or 2 days. If nothing is provided the mute will use the set default time or indefinite if not set.
+
+### ``++mutechannel <users...> [time_and_reason]``
+Mute a user in the current text channel. <users...> is a space separated list of usernames, ID's, or mentions. [time_and_reason] is the time to mute for and reason. Time is any valid time length such as 30 minutes or 2 days. If nothing is provided the mute will use the set default time or indefinite if not set.
+
+### ``++muteset <subcommand>
+Mute settings. use `++help muteset` to get subcommands
+
+### ``++unmute <users...> [reason]``
+Unmute users. <users...> is a space separated list of usernames, ID's, or mentions. [reason] is the reason for the unmute.
+
+### ``++unmutechannel <users...> [reason]``
+Unmute a user in this channel. <users...> is a space separated list of usernames, ID's, or mentions. [reason] is the reason for the unmute.
+
+### ``++voicemute <users...> [reason]``
+Mute a user in their current voice channel.<users...> is a space separated list of usernames, ID's, or mentions. [time_and_reason] is the time to mute for and reason. Time is any valid time length such as 30 minutes or 2 days. If nothing is provided the mute will use the set default time or indefinite if not set.
+
+### ``++voiceunmute <users...> [reason]``
+Unmute a user in their current voice channel. <users...> is a space separated list of usernames, ID's, or mentions. [reason] is the reason for the unmute.
