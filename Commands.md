@@ -448,7 +448,7 @@ Prefix management. use `++help prefix` to get subcommands.
 ### ``++forgetme``
 Remove all of your upcoming reminders.
 
-### ``++reminder <subcommand>
+### ``++reminder <subcommand>``
 Manage your reminders. use `++help reminder` to get subcommands.
 
 ### ``++remindme [time_and_optional_text]``
