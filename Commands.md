@@ -363,7 +363,7 @@ Mute users. <users...> is a space separated list of usernames, ID's, or mentions
 ### ``++mutechannel <users...> [time_and_reason]``
 Mute a user in the current text channel. <users...> is a space separated list of usernames, ID's, or mentions. [time_and_reason] is the time to mute for and reason. Time is any valid time length such as 30 minutes or 2 days. If nothing is provided the mute will use the set default time or indefinite if not set.
 
-### ``++muteset <subcommand>
+### ``++muteset <subcommand>``
 Mute settings. use `++help muteset` to get subcommands
 
 ### ``++unmute <users...> [reason]``
