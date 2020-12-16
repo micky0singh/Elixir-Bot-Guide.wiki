@@ -405,3 +405,37 @@ Unfreeze a user's nickname.
 
 ### ``++nitrorole <subcommand>``
 Settings for NitroRole cog. use `++help nitrorole` to get subcommands.
+
+# **📜OnlineStats**
+### ``++onlineinfo [member]``
+Show what devices a member is using.
+
+### ``++onlinestatus``
+Print how many people are using each type of device.
+
+# **📜Permissions**
+### ``++permissions <subcommand>``
+Command permission management tools. Use `++help permissions` to get subcommands.
+
+# **📜PfpImgen**
+### ``++banner [member]``
+Banner
+
+### ``++bonk [member]``
+Bonk! Go to horny jail.
+
+### ``++istop [member] <text>``
+Tell someone to stop blabbering away
+
+### ``++neko [member]``
+Make a neko avatar...
+
+### ``++nickel [member] <text>``
+If I had a nickel for everytime someone ran this command..
+I'd probably have a lot.
+
+### ``++shutup [member] <text>``
+Will you shutup, man
+
+### ``++simp [member]``
+You are now a simp.
