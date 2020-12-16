@@ -328,3 +328,27 @@ Kick a member from a voice channel.
 ### ``++voiceunban <user> [reason]``
 Unban a user from speaking and listening in the server's voice channels.
 
+# **📜ModLog**
+### ``++case <number>``
+Show the specified case.
+
+### ``++casesfor <member>``
+Display cases for the specified member.
+
+### ``++modlogset <subcommand>``
+Manage modlog settings. use `++help modlogset` to get subcommands.
+
+### ``++reason [case] <reason>``
+Specify a reason for a modlog case. Please note that you can only edit cases you are the owner of unless you are a mod, admin or server owner.
+
+# **📜ModRoles**
+### ``++assignrole <role> <member>``
+Assign a role to a member.
+**NOTE: The role is case sensitive!**
+
+### ``++modroles <subcommand>``
+Settings for assignable roles. use `++help modroles` to get subcommands.
+
+### ``++unassignrole <role> <member>``
+Unassign a role from a member.
+**NOTE: The role is case sensitive!**
