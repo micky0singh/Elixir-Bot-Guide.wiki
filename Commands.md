@@ -439,3 +439,32 @@ Will you shutup, man
 
 ### ``++simp [member]``
 You are now a simp.
+
+# **📜Prefix**
+### ``++prefix <subcommand>``
+Prefix management. use `++help prefix` to get subcommands.
+
+# **📜RemindMe**
+### ``++forgetme``
+Remove all of your upcoming reminders.
+
+### ``++reminder <subcommand>
+Manage your reminders. use `++help reminder` to get subcommands.
+
+### ``++remindme [time_and_optional_text]``
+Create a reminder with optional reminder text.
+Either of the following formats are allowed:
+++remindme [in] <time> [to] [reminder_text]
+++remindme [to] [reminder_text] [in] <time>
+
+### ``++remindmeset <subcommand>``
+Manage RemindMe settings. use `++help remindmeset` to get subcommands.
+
+# **📜Reports**
+### ``++report [_report]``
+Send a report.
+Use without arguments for interactive reporting, or do
+++report <text> to use it non-interactively.
+
+### ``++reportset <subcommand>``
+Manage Reports. use `++help reportset` to get subcommands.
