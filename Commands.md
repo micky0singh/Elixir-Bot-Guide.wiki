@@ -238,7 +238,7 @@ Find which cog a command comes from.
 Strip a user of their roles, apply the dungeon role, and blacklist them.
 If the blacklist toggle is off, the user will not be blacklisted from the bot.
 
-### **++dungeon <subcommand>
+### ``++dungeon <subcommand>``
 Main dungeon commands. use `++help dungeon` to get all subcommands.
 
 # **📜Filter**
